@@ -12,5 +12,7 @@
    ```bash
    cd src
    docker-compose up -d
+<img src="docs/screenshots/lab1-server1.png" width="700">
+<img src="docs/screenshots/lab1-server2.png" width="700">  
 <img src="docs/screenshots/dashboard-offline.png" width="700">
 <img src="docs/screenshots/dashboard-online.png" width="700">
